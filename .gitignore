@@ -1,0 +1,47 @@
+# Secrets – never commit
+.env
+.env.*
+.env.local
+*.key
+*.pem
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
+
+# Node / frontend
+node_modules/
+apps/web/dist/
+
+# Generated / cache
+apps/api/static/reports/
+apps/api/cache/
+apps/api/data/faults_cache.json
+output/
+artifacts/
+*.parquet
+*.joblib
+*.pkl
+*.pkl.gz
+
+# Large generated data (keep small demo JSON if you add it)
+# output/*.csv
+# output/*.parquet
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
